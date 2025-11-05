@@ -240,3 +240,4 @@ print("Script de teleporte carregado com sucesso!")
 
 
 
+

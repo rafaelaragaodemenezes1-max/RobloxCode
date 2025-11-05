@@ -455,3 +455,4 @@ _G.WorldwideMessageSystem = {
 print("🌍 Sistema de Mensagens Mundiais carregado com sucesso!")
 
 
+

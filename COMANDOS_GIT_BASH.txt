@@ -1,0 +1,99 @@
+===========================================
+  COMANDOS PARA EXECUTAR NO GIT BASH
+===========================================
+
+IMPORTANTE: Execute estes comandos no Git Bash, não no PowerShell!
+
+
+═══════════════════════════════════════════
+PASSO 1: Navegar até a pasta do projeto
+═══════════════════════════════════════════
+
+cd "/c/Users/rafae/OneDrive/Documentos/Roblox Codes"
+
+
+═══════════════════════════════════════════
+PASSO 2: Verificar se o Git está funcionando
+═══════════════════════════════════════════
+
+git --version
+
+
+═══════════════════════════════════════════
+PASSO 3: Configurar SUA conta (apenas esta pasta)
+═══════════════════════════════════════════
+
+# Substitua pelos seus dados reais:
+git config user.name "Seu Nome Completo"
+git config user.email "seu-email@exemplo.com"
+
+# Verificar se foi configurado:
+git config user.name
+git config user.email
+
+
+═══════════════════════════════════════════
+PASSO 4: Verificar se já existe repositório Git
+═══════════════════════════════════════════
+
+git status
+
+
+═══════════════════════════════════════════
+PASSO 5: Inicializar Git (se necessário)
+═══════════════════════════════════════════
+
+# Só execute se o git status der erro de "not a git repository":
+git init
+
+
+═══════════════════════════════════════════
+PASSO 6: Conectar ao seu repositório do GitHub
+═══════════════════════════════════════════
+
+# Substitua pela URL do SEU repositório:
+git remote add origin https://github.com/SEU-USUARIO/nome-do-repo.git
+
+# Verificar se foi conectado:
+git remote -v
+
+
+═══════════════════════════════════════════
+PASSO 7: Enviar seus arquivos para o GitHub
+═══════════════════════════════════════════
+
+# Adicionar todos os arquivos:
+git add .
+
+# Fazer o primeiro commit:
+git commit -m "Initial commit - Meus códigos do Roblox"
+
+# Enviar para o GitHub:
+git push -u origin main
+
+# Se der erro de "branch não encontrada", tente:
+git push -u origin master
+
+
+═══════════════════════════════════════════
+DICAS IMPORTANTES
+═══════════════════════════════════════════
+
+✅ Use git config SEM --global (isso garante que só afeta esta pasta)
+✅ Seu pai não será afetado porque a configuração é local
+✅ Cada comando deve ser executado um por vez
+✅ Se pedir senha/autenticação, você precisará de um Personal Access Token
+
+
+═══════════════════════════════════════════
+COMO OBTER PERSONAL ACCESS TOKEN
+═══════════════════════════════════════════
+
+1. Acesse: https://github.com/settings/tokens
+2. Clique em "Generate new token" → "Generate new token (classic)"
+3. Dê um nome: "Meu PC - Roblox Codes"
+4. Marque: repo (acesso completo aos repositórios)
+5. Clique em "Generate token"
+6. COPIE O TOKEN (você só vê ele uma vez!)
+7. Use o TOKEN como senha quando o Git pedir
+

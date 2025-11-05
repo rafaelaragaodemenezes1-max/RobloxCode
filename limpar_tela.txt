@@ -1,0 +1,12 @@
+===========================================
+  LIMPAR TELA DO GIT BASH
+===========================================
+
+Para limpar a tela do terminal, execute:
+
+clear
+
+Ou pressione: Ctrl + L
+
+Isso vai limpar toda a tela e deixar o terminal vazio.
+

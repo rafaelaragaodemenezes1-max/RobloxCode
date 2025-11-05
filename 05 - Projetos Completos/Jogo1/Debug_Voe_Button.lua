@@ -250,3 +250,4 @@ print("💡 Abra o Output (F9) para ver as mensagens de debug")
 print("💡 Clique no botão 'Voe' e veja o que acontece no console")
 
 
+

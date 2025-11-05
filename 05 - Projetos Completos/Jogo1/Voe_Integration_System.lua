@@ -445,3 +445,4 @@ _G.VoeIntegration = {
 
 debugPrint("Sistema de Integração Voe carregado! 🔗")
 
+

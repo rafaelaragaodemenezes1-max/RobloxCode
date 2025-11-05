@@ -103,3 +103,4 @@ if remoteEvents:FindFirstChild("BanPlayer") then
 end
 
 print("🎮 Sistema de Admin ServerScript carregado com sucesso!")
+

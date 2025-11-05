@@ -122,3 +122,4 @@ local ADMIN_RANKS = {255, 254, 253} -- Ajuste conforme necessário
 **Execute o debug e me diga o que apareceu no Output! 🔍**
 
 
+

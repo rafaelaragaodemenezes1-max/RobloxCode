@@ -458,3 +458,4 @@ debugPrint("Sistema Voe Starter carregado! 🚀")
 debugPrint("Configure o ADMIN_GROUP_ID e execute o jogo!")
 debugPrint("Use !voe_help para ver comandos disponíveis")
 
+

@@ -650,3 +650,4 @@ _G.VoeSystem = {
 
 debugPrint("Sistema de Voo Aprimorado carregado com sucesso! ✈️")
 
+

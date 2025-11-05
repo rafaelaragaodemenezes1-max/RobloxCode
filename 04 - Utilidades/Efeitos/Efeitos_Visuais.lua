@@ -482,3 +482,4 @@ print("✅ Efeitos Visuais carregados com sucesso!")
 
 
 
+

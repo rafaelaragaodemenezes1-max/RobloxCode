@@ -479,3 +479,4 @@ _G.VoeFix = {
 print("✈️ Sistema de Correção do Botão 'Voe' carregado com sucesso!")
 
 
+

@@ -340,3 +340,4 @@ print("✈️ Sistema de Correção Simples do Botão 'Voe' carregado!")
 print("💡 Se o botão não funcionar, use o comando /fly no chat")
 
 
+

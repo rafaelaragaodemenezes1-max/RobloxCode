@@ -356,3 +356,4 @@ RunService.Heartbeat:Connect(function()
 end)
 
 print("Sistema de Admin LocalScript carregado com sucesso!")
+
